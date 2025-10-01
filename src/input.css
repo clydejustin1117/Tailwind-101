@@ -1,1 +1,55 @@
 @import "tailwindcss";
+
+/* Custom Class I like things to do */
+
+
+.grid-child{
+    @apply bg-[#cf3044] text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.go-roaming-grid{
+    @apply bg-red-300 text-[#292b4f] px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.drinking-coffe-grid{
+    @apply bg-yellow-300 text-[#292b4f] px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.new-tech-grid{
+    @apply bg-green-400 text-[#292b4f] px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.sleeping-grid{
+    @apply bg-blue-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.something-good-grid{
+    @apply bg-purple-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.fast-food-grid{
+    @apply bg-gray-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.mobile-legends-grid{
+    @apply bg-orange-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.Meditation-grid{
+    @apply bg-pink-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.Traveling-grid{
+    @apply bg-teal-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.Swimming-grid{
+    @apply bg-cyan-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+.Watching-movies-grid{
+    @apply bg-indigo-400 text-white px-6 py-3 rounded-lg shadow-md text-lg font-medium
+}
+
+/* Custom Class My Hobbeies */
+
+.my-hobbies-grid{
+    @apply list-disc list-inside space-y-2 text-lg font-medium text-yellow-200
+}
+
+/* Naming Class*/
+.Introduction-grid {
+  @apply max-w-3xl w-full text-center bg-[#7ead8b] rounded-md px-8 py-6 shadow-md
+}
+.name-grid {
+    @apply font-mono text-5xl font-extrabold tracking-wide leading-tight underline decoration-yellow-400 decoration-4 underline-offset-8 mb-4
+}
